@@ -517,7 +517,7 @@ Algumas ferramentas que podem auxiliar na identificação e prevenção de ataqu
 | Suricata   | Detecção e prevenção de ameaças na rede              |
 | Snort      | Sistema de detecção e prevenção de intrusões         |
 
-6. Inteligência Artificial na Segurança Cibernética
+### 🔒 6. Inteligência Artificial na Segurança Cibernética
 
 Implementar soluções de Inteligência Artificial (IA) e Machine Learning para analisar padrões de autenticação e identificar comportamentos suspeitos.
 
